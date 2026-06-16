@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern QR Generator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <div class="app-container">
+      <div class="glass-card">
+        <header>
+          <h1>QR Generator</h1>
+        </header>
+
+        <div class="input-section">
+          <textarea id="data-input" placeholder="Enter text or URL here..."></textarea>
+          <button id="generate-btn" class="primary-btn">Generate QR Code</button>
+        </div>
+
+        <div id="output-section" class="output-section hidden">
+          <div class="qr-container">
+            <canvas id="qr-canvas"></canvas>
+          </div>
+          <button id="download-btn" class="secondary-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            Download PNG
+          </button>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
